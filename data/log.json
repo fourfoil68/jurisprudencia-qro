@@ -1,10 +1,10 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-08",
  "ok": true,
- "nota": "41 tesis nuevas; \u00faltimo registro 2033018",
+ "nota": "66 tesis nuevas; \u00faltimo registro 2033084",
  "codigos_http": {
-  "404": 1161,
-  "200": 41
+  "404": 1186,
+  "200": 66
  },
  "diagnostico": {
   "scjn_portada": 200,
